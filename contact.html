@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Reva Web</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background-color: #f6f3ef;
+      color: #222;
+    }
+
+    /* Navbar */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #fff;
+      padding: 15px 60px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .logo {
+      font-size: 1.5em;
+      font-weight: bold;
+      color: #2f3a56;
+      letter-spacing: 1px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 30px;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #222;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: #c0b283;
+    }
+
+    /* Contact Section */
+    .contact-container {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 60px;
+      padding: 80px 60px;
+    }
+
+    .contact-container img {
+      width: 380px;
+      height: auto;
+      border-radius: 8px;
+      object-fit: cover;
+    }
+
+    .contact-form {
+      background-color: #fff;
+      padding: 40px 50px;
+      border-radius: 10px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+      width: 400px;
+    }
+
+    .contact-form h2 {
+      font-size: 2em;
+      margin-bottom: 20px;
+      color: #1c1c1c;
+    }
+
+    .info-line {
+      margin-bottom: 15px;
+      font-size: 1em;
+      color: #333;
+    }
+
+    .info-line strong {
+      display: inline-block;
+      width: 100px;
+      color: #2f3a56;
+    }
+
+    .contact-info {
+      margin-top: 30px;
+      font-size: 0.95em;
+      color: #444;
+    }
+
+    .contact-info p {
+      margin: 8px 0;
+    }
+
+    .social {
+      margin-top: 15px;
+    }
+
+    .social a {
+      text-decoration: none;
+      color: #222;
+      margin-right: 15px;
+      font-size: 1.2em;
+      transition: color 0.3s;
+    }
+
+    .social a:hover {
+      color: #c0b283;
+    }
+
+    @media (max-width: 900px) {
+      .contact-container {
+        flex-direction: column;
+      }
+      .contact-form {
+        width: 100%;
+        max-width: 400px;
+      }
+      .contact-container img {
+        width: 100%;
+        max-width: 350px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">Reva Web</div>
+    <div class="nav-links">
+      <a href="layout.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Contact Section -->
+  <section class="contact-container">
+    <img src="img/Gambar Profile 2025-10-19 pukul 16.10.23_ecc9976d.jpg" alt="Foto Revalina">
+
+    <div class="contact-form">
+      <h2>Contact Us</h2>
+
+      <div class="info-line"><strong>Nama:</strong> Revalina</div>
+      <div class="info-line"><strong>Nomor:</strong> 0878787888</div>
+      <div class="info-line"><strong>Alamat:</strong> Jl. Arwinda</div>
+
+      <div class="contact-info">
+        <div class="social">
+          <a href="#"><i>☕</i></a>
+          <a href="#"><i>📚</i></a>
+          <a href="#"><i>🪼</i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>

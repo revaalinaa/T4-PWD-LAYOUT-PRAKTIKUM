@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About - Reva Web</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #f8f6f3;
+      color: #1c1c1c;
+    }
+
+    /* ===== NAVBAR ===== */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      border-bottom: 1px solid #ddd;
+      background-color: #fff;
+    }
+
+    .logo {
+      font-size: 1.3em;
+      font-weight: bold;
+      color: #2f3a56;
+      letter-spacing: 1px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 30px;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #222;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: #c0b283;
+    }
+
+    /* ===== ABOUT SECTION ===== */
+    .about-container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 80px 100px;
+      gap: 60px;
+    }
+
+    .about-text {
+      flex: 1;
+    }
+
+    .about-text h1 {
+      font-size: 4em;
+      line-height: 1.1;
+      margin: 0;
+      color: #1c1c1c;
+      font-weight: 600;
+    }
+
+    .about-text p {
+      margin-top: 25px;
+      font-size: 1em;
+      color: #444;
+      line-height: 1.6;
+      max-width: 500px;
+    }
+
+    .about-text strong {
+      color: #2f3a56;
+    }
+
+    .about-img {
+      flex: 1;
+      text-align: right;
+    }
+
+    .about-img img {
+      width: 380px;
+      height: auto;
+      border-radius: 8px;
+      object-fit: cover;
+      box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+    }
+
+    /* ===== FOOTER SOCIALS ===== */
+    footer {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 30px;
+      border-top: 1px solid #ddd;
+      background-color: #fff;
+    }
+
+    footer a {
+      text-decoration: none;
+      color: #222;
+      transition: color 0.3s;
+    }
+
+    footer a:hover {
+      color: #c0b283;
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 900px) {
+      .about-container {
+        flex-direction: column;
+        text-align: center;
+        padding: 60px 30px;
+      }
+
+      .about-img img {
+        width: 90%;
+        margin-top: 20px;
+      }
+
+      .about-text h1 {
+        font-size: 2.8em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <div class="logo">Reva Web</div>
+    <div class="nav-links">
+      <a href="layout.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <!-- ABOUT SECTION -->
+  <section class="about-container">
+    <div class="about-text">
+      <h1>Revalina<br>Web Designer</h1>
+      <p>Halo! Saya <strong>Revalina</strong>, seorang pelajar yang memiliki minat besar dalam dunia desain web dan teknologi. 
+      Saya suka menciptakan tampilan website yang estetik, minimalis, dan mudah digunakan. 
+      Proyek saya meliputi desain portofolio pribadi dan galeri kreatif.</p>
+    </div>
+
+    <div class="about-img">
+      <img src="img/Gambar Profile 2025-10-19 pukul 16.10.23_ecc9976d.jpg" alt="Foto Revalina">
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <a href="#">Instagram</a>
+    <a href="#">Facebook</a>
+  </footer>
+s
